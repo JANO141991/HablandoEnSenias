@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+HablandoEnv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Local data
+*.log
+*.sqlite

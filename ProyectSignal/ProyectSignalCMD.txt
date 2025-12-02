@@ -1,0 +1,11 @@
+✅ 1. Crear directorio base y entorno virtual
+Desde CMD o PowerShell:
+
+
+cd C:\Users\aleja\Desktop
+mkdir ProyectSignal
+cd ProyectSignal
+python -m venv HablandoEnv
+HablandoEnv\Scripts\activate
+
+pip install django==5.1.3 opencv-python==4.7.0.68 mediapipe==0.10.5 scikit-learn==1.2.0 numpy<2.0
